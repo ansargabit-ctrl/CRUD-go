@@ -86,7 +86,7 @@ func(s*Server) DeleteUser(w http.ResponseWriter,r *http.Request) {
 		w.WriteHeader(http.StatusNotFound)
 		json.NewEncoder(w).Encode(ErrorResponse{"not found"})
 		return
-	 }
+	 } 	 	
 	w.Header().Set("Content-Type","application/json")
 	w.WriteHeader(http.StatusOK)
 	json.NewEncoder(w).Encode(SuccesMessage{Message: "the user succesfully deleted"})
